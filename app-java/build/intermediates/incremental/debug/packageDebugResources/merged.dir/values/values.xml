@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">liuyuanhai-android-mvvm-java</string>
+    <string name="fetch_user_failed">获取用户失败</string>
+    <string name="load_user">获取用户</string>
+    <string name="user_name_placeholder">点击按钮获取用户</string>
+</resources>
